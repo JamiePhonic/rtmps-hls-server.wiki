@@ -1,6 +1,6 @@
 # To stream to the server
 
-## Stream RTMP to the server
+### Using RTMP
 - **Stream live RTMP content to:**
 
   ```
@@ -15,7 +15,7 @@
   - Server: `rtmp://<server ip>:1935/live`.
   - Stream key: anything you want, however provided video players assume stream key is `test`
 
-## Stream RTMPS to the server
+### Using RTMPS
 - **Stream live RTMPS content to:**
 
   ```
