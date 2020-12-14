@@ -18,6 +18,7 @@
 ***
 
 ### Using RTMPS
+#### NOTE: RTMPS Support is provided ONLY for testing, or for where you require RTMPS support locally on a non public domain. (i.e. a .loc or .local domain) <br />If you want to stream to the server from across the internet, It's recommended to use NginxProxyMan and add this server as a "Stream Host" and apply SSL to that.
 - **Stream live RTMPS content to:**
 
   ```
