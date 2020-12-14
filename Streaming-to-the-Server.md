@@ -15,6 +15,8 @@
   - Server: `rtmp://<server ip>:1935/live`.
   - Stream key: anything you want, however provided video players assume stream key is `test`
 
+***
+
 ### Using RTMPS
 - **Stream live RTMPS content to:**
 
