@@ -1,5 +1,3 @@
-# Usage
-
 ## To run the server
 
 ### Debian based image 
