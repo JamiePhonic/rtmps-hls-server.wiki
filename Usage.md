@@ -18,4 +18,4 @@ WHERE:
 When you start the container, the default players and configuration files will be copied into `/your/local/assets/` to allow you to easily access and edit them. <br />
 Change this directory to a valid location on your host, for example: `/docker/rmtp-server/`
 
-[Streaming to the server](../Streaming-to-the-Server)
+[Streaming to the server](Streaming-to-the-Server)
