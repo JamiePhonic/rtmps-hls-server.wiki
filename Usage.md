@@ -2,12 +2,12 @@
 
 ### Debian based image 
 ```shell
-docker run -d -p 1935:1935 -p 1936:1936 -p 8080:8080 -e PUID=$UID -e PGID=0 -e SSL_DOMAIN='your.domain.tld' -v /your/local/assets/:/assets jamiephonic/rtmp-hls-stunnel:latest
+docker run -d -p 1935:1935 -p 1936:1936 -p 8080:8080 -e PUID=$UID -e PGID=0 -e SSL_DOMAIN='your.domain.tld' -v /your/local/assets/:/assets jamiephonic/rtmps-hls-server:latest
 ```
 
 ### Alpine based image
 ```shell
-docker run -d -p 1935:1935 -p 1936:1936 -p 8080:8080 -e PUID=$UID -e PGID=0 -e SSL_DOMAIN='your.domain.tld' -v /your/local/assets/:/assets jamiephonic/rtmp-hls-stunnel:latest
+docker run -d -p 1935:1935 -p 1936:1936 -p 8080:8080 -e PUID=$UID -e PGID=0 -e SSL_DOMAIN='your.domain.tld' -v /your/local/assets/:/assets jamiephonic/rtmps-hls-server:latest-alpine
 ```
 
 WHERE:
