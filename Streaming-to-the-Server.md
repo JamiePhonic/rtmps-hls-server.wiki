@@ -23,10 +23,10 @@
 - **Stream live RTMPS content to:**
 
   ```
-  rtmps://<server ip>:1936/live/<stream_key>
+  rtmps://<ssl_domain>:1936/live/<stream_key>
   ```
 
-  where `<stream_key>` is any stream key you specify.
+  where `<ssl_domain>` is the value of the `SSL_DOMAIN` variable passed to docker and `<stream_key>` is any stream key you specify.
 
 - **Configure [OBS](https://obsproject.com/) to stream content:** <br />
   Go to Settings > Stream, choose the following settings:
